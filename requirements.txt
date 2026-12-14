@@ -1,0 +1,12 @@
+# Notebooks were run in Google Colab (Python 3.13, OpenJDK 21).
+# ESA SNAP 14.0.0 is installed inside the notebook; its Python bridge (esa_snappy / jpy)
+# is configured from the SNAP installation with snappy-conf.
+esa-snappy
+numpy
+scipy
+scikit-image
+matplotlib
+rasterio
+geopandas
+requests
+tqdm
